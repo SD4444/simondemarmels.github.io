@@ -319,6 +319,18 @@ p {
     color: var(--text-muted);
 }
 
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form textarea:-webkit-autofill,
+.contact-form textarea:-webkit-autofill:hover,
+.contact-form textarea:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px rgba(18, 12, 32, 0.95) inset;
+    -webkit-text-fill-color: var(--text-heading);
+    border-color: var(--accent);
+    caret-color: var(--text-heading);
+}
+
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
